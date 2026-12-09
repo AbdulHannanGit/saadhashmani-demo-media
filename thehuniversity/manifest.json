@@ -1,0 +1,480 @@
+{
+  "name": "The H University theme media",
+  "theme_version": "1.1.0",
+  "base_url": "https://raw.githubusercontent.com/AbdulHannanGit/saadhashmani-demo-media/main/thehuniversity/",
+  "files": [
+    {
+      "key": "logo-h-university",
+      "path": "assets/logo-h-university.webp",
+      "title": "logo h university",
+      "alt": "",
+      "sha1": "e3e90f455de9922687e8463e1f21cbbb328b4512",
+      "bytes": 111022
+    },
+    {
+      "key": "partner-trading-papa",
+      "path": "assets/partner/trading-papa.webp",
+      "title": "trading papa",
+      "alt": "",
+      "sha1": "b7768ef2c96c11da4e644034094f07248a6ffff6",
+      "bytes": 40824
+    },
+    {
+      "key": "members-m1",
+      "path": "assets/members/m1.jpg",
+      "title": "m1",
+      "alt": "",
+      "sha1": "2994d19b4b8b624543b2fd5527d28dfda5e48471",
+      "bytes": 5466
+    },
+    {
+      "key": "members-m2",
+      "path": "assets/members/m2.jpg",
+      "title": "m2",
+      "alt": "",
+      "sha1": "e07dd0b8ff16e737f793da97c11e15e05725d771",
+      "bytes": 5703
+    },
+    {
+      "key": "members-m3",
+      "path": "assets/members/m3.jpg",
+      "title": "m3",
+      "alt": "",
+      "sha1": "664de192a7fe2b8d9a29e79621aae2abac4ae6ad",
+      "bytes": 7194
+    },
+    {
+      "key": "members-m4",
+      "path": "assets/members/m4.jpg",
+      "title": "m4",
+      "alt": "",
+      "sha1": "ad0f96fc85e9dbe67a9c114c4b90b61490b6a4d1",
+      "bytes": 6366
+    },
+    {
+      "key": "members-m5",
+      "path": "assets/members/m5.jpg",
+      "title": "m5",
+      "alt": "",
+      "sha1": "ef95c1b625e636d856b1d5bf238364d083aef7e1",
+      "bytes": 5442
+    },
+    {
+      "key": "img-hero",
+      "path": "assets/img/hero.jpg",
+      "title": "hero",
+      "alt": "",
+      "sha1": "6ef164ebf221f31c6016c6be7f6ec7e041079c91",
+      "bytes": 153450
+    },
+    {
+      "key": "img-hero-plate",
+      "path": "assets/img/hero-plate.jpg",
+      "title": "hero plate",
+      "alt": "",
+      "sha1": "43262eb50342ffb5dbbc871dd29792f9562bfb89",
+      "bytes": 151384
+    },
+    {
+      "key": "img-gap",
+      "path": "assets/img/gap.jpg",
+      "title": "gap",
+      "alt": "",
+      "sha1": "8fd9c5d687150732f84b0751f33363b34c771534",
+      "bytes": 191670
+    },
+    {
+      "key": "img-founder",
+      "path": "assets/img/founder.jpg",
+      "title": "founder",
+      "alt": "Saad Hashmani standing by a tall window at dusk",
+      "sha1": "cff29e0a58053e9ebe3f875708584a259fc543c5",
+      "bytes": 159380
+    },
+    {
+      "key": "img-platform",
+      "path": "assets/img/platform.jpg",
+      "title": "platform",
+      "alt": "A learner at a laptop late at night, following a video lesson by lamplight",
+      "sha1": "ffecf7a5ceaba48dc2e04f3e481aa9c9e9358501",
+      "bytes": 169222
+    },
+    {
+      "key": "img-mission-community",
+      "path": "assets/img/mission-community.jpg",
+      "title": "mission community",
+      "alt": "Four young men studying together at a table at night, working through a lesson on their laptops",
+      "sha1": "76e5af09d07c9e123b12d6a0f6f5aceab3f9d8c0",
+      "bytes": 241146
+    },
+    {
+      "key": "img-mission-opportunity",
+      "path": "assets/img/mission-opportunity.jpg",
+      "title": "mission opportunity",
+      "alt": "A young man packing an order for his own online shop beside his laptop",
+      "sha1": "217d8bfb9ec52216c958b7df39eb89d0087107b1",
+      "bytes": 269931
+    },
+    {
+      "key": "desk-desk-plate",
+      "path": "assets/desk/desk-plate.jpg",
+      "title": "desk plate",
+      "alt": "",
+      "sha1": "e9d078123818251deed88d73d12b565dffae61bd",
+      "bytes": 159987
+    },
+    {
+      "key": "desk-desk-loop",
+      "path": "assets/desk/desk-loop.mp4",
+      "title": "desk loop",
+      "alt": "",
+      "sha1": "9c0c08532e3e865f77a70f8b0475f596c71b3205",
+      "bytes": 201373
+    },
+    {
+      "key": "desk-private-label",
+      "path": "assets/desk/private-label.webp",
+      "title": "private label",
+      "alt": "A plain black product box with an amber bottle and a pouch",
+      "sha1": "2f7da06e29837208974c9541dc642ae08b08a74b",
+      "bytes": 41888
+    },
+    {
+      "key": "desk-wholesale",
+      "path": "assets/desk/wholesale.webp",
+      "title": "wholesale",
+      "alt": "A stack of taped shipping cartons",
+      "sha1": "e9433c69a265d1a306cbb5e9e838d121a174efc1",
+      "bytes": 35422
+    },
+    {
+      "key": "desk-crypto",
+      "path": "assets/desk/crypto.webp",
+      "title": "crypto",
+      "alt": "A gold coin standing on its edge beside a small stack",
+      "sha1": "0f3d5cd79137d97b58de2c177f421a4644c98ef3",
+      "bytes": 149722
+    },
+    {
+      "key": "desk-shopify",
+      "path": "assets/desk/shopify.webp",
+      "title": "shopify",
+      "alt": "A green shopping bag and a parcel tied with string",
+      "sha1": "dc9e728df353f33e9a42f1b74d93555fe41b1583",
+      "bytes": 43494
+    },
+    {
+      "key": "desk-tiktok",
+      "path": "assets/desk/tiktok.webp",
+      "title": "tiktok",
+      "alt": "A phone on a small tripod in front of a ring light",
+      "sha1": "1b38d56487b4818b1d238d8c523b501e8ae53c03",
+      "bytes": 25612
+    },
+    {
+      "key": "desk-video-editing",
+      "path": "assets/desk/video-editing.webp",
+      "title": "video editing",
+      "alt": "A camera beside a pair of studio headphones",
+      "sha1": "08a459b5f0a6ad1809812b5c083f30dbab5fb2c5",
+      "bytes": 63752
+    },
+    {
+      "key": "desk-client",
+      "path": "assets/desk/client.webp",
+      "title": "client",
+      "alt": "An open leather folder with a signed page and a fountain pen",
+      "sha1": "cfa97a5a23107cb563a5c9dafc2e5876aa51174b",
+      "bytes": 79418
+    },
+    {
+      "key": "desk-immigration",
+      "path": "assets/desk/immigration.webp",
+      "title": "immigration",
+      "alt": "A passport with a boarding pass and a brass compass",
+      "sha1": "c69ad1561a7148667b547095f6bb568858c536b0",
+      "bytes": 85700
+    },
+    {
+      "key": "desk-daraz",
+      "path": "assets/desk/daraz.webp",
+      "title": "daraz",
+      "alt": "Two orange courier parcels",
+      "sha1": "25ee9f778fe024abd9a41ed3b00834e7ac80bec1",
+      "bytes": 66936
+    },
+    {
+      "key": "desk-ai",
+      "path": "assets/desk/ai.webp",
+      "title": "ai",
+      "alt": "An open laptop with a softly glowing screen",
+      "sha1": "b15f556fb32b19285b2ff9668688d94da13016f5",
+      "bytes": 40142
+    },
+    {
+      "key": "city-city-0",
+      "path": "assets/city/city-0.jpg",
+      "title": "city 0",
+      "alt": "",
+      "sha1": "b9f31a8633eeef06cd19d953ed3ee6b8dd3b748e",
+      "bytes": 90023
+    },
+    {
+      "key": "city-city-1",
+      "path": "assets/city/city-1.jpg",
+      "title": "city 1",
+      "alt": "",
+      "sha1": "185f9151229449f8fcc293cf7f60989ec55757a5",
+      "bytes": 148405
+    },
+    {
+      "key": "city-city-2",
+      "path": "assets/city/city-2.jpg",
+      "title": "city 2",
+      "alt": "",
+      "sha1": "726a40893a772a103c4e6b788057c806b5a22bb3",
+      "bytes": 175291
+    },
+    {
+      "key": "podcasts-kcjlfhkcpj4",
+      "path": "assets/podcasts/kCjLfHKCPJ4.jpg",
+      "title": "kCjLfHKCPJ4",
+      "alt": "",
+      "sha1": "152e9f35756c74e38ed781188380e1b0b955e2d9",
+      "bytes": 62305
+    },
+    {
+      "key": "podcasts-gz5ymezzrsm",
+      "path": "assets/podcasts/gz5yMEZzrsM.jpg",
+      "title": "gz5yMEZzrsM",
+      "alt": "",
+      "sha1": "ffe61a7edfa506180ad315b5b7bbfc34b51d37b1",
+      "bytes": 49401
+    },
+    {
+      "key": "podcasts-iun7ttxftmk",
+      "path": "assets/podcasts/iUn7TTXfTmk.jpg",
+      "title": "iUn7TTXfTmk",
+      "alt": "",
+      "sha1": "29e17495868088a4c8659a77f5d00fe7ad4714a6",
+      "bytes": 75845
+    },
+    {
+      "key": "podcasts-mvxua-u3sw4",
+      "path": "assets/podcasts/MVXua-u3SW4.jpg",
+      "title": "MVXua u3SW4",
+      "alt": "",
+      "sha1": "aa93420f936a48208e00975493ca5c34988ef778",
+      "bytes": 50832
+    },
+    {
+      "key": "podcasts-wanstcddy-w",
+      "path": "assets/podcasts/wAnStcdDy-w.jpg",
+      "title": "wAnStcdDy w",
+      "alt": "",
+      "sha1": "5f9afda1a3be61f584b25d5aeb9dc0e45a9beb9e",
+      "bytes": 54622
+    },
+    {
+      "key": "podcasts-wk0ch-uzeey",
+      "path": "assets/podcasts/Wk0Ch-UzEEY.jpg",
+      "title": "Wk0Ch UzEEY",
+      "alt": "",
+      "sha1": "e74dbaa5e2cabbf622e3f7d87d3f471b4c7c67c5",
+      "bytes": 69385
+    },
+    {
+      "key": "podcasts-xbch7a01qc0",
+      "path": "assets/podcasts/xbcH7a01Qc0.jpg",
+      "title": "xbcH7a01Qc0",
+      "alt": "",
+      "sha1": "1aa6a6d24eb0b0aa0a619edea3466b48f799f37b",
+      "bytes": 57571
+    },
+    {
+      "key": "podcasts-xzrwiopkoky",
+      "path": "assets/podcasts/xZrWIopkOkY.jpg",
+      "title": "xZrWIopkOkY",
+      "alt": "",
+      "sha1": "0e0525b36f857d0873622135d7db31d3cf195cc0",
+      "bytes": 61594
+    },
+    {
+      "key": "podcasts-ykecu0rn-xa",
+      "path": "assets/podcasts/yKeCu0Rn-xA.jpg",
+      "title": "yKeCu0Rn xA",
+      "alt": "",
+      "sha1": "ffc250b14d41aede35de3e587db4ba4ff6c8ee70",
+      "bytes": 83391
+    },
+    {
+      "key": "podcasts-zau6u6wgwgy",
+      "path": "assets/podcasts/ZAU6U6WGwGY.jpg",
+      "title": "ZAU6U6WGwGY",
+      "alt": "",
+      "sha1": "9cb97ee2ad4b50f7006fdb130c61575d0d0b88a9",
+      "bytes": 63127
+    },
+    {
+      "key": "podcasts-zyobktussec",
+      "path": "assets/podcasts/zYObkTusSEc.jpg",
+      "title": "zYObkTusSEc",
+      "alt": "",
+      "sha1": "01dde9ebe200b40e51966bad232f1cfe47349abc",
+      "bytes": 97476
+    },
+    {
+      "key": "podcasts-a7aaahqifhq",
+      "path": "assets/podcasts/A7AaahqIfHQ.jpg",
+      "title": "A7AaahqIfHQ",
+      "alt": "",
+      "sha1": "b2c926e4915a2424d36d9d059936f2c1f1bd8bf2",
+      "bytes": 69538
+    },
+    {
+      "key": "podcasts-qbvuriaribc",
+      "path": "assets/podcasts/qbVuRiarIbc.jpg",
+      "title": "qbVuRiarIbc",
+      "alt": "",
+      "sha1": "cc2d33e020a98f562e9ed7018a60eda7251f5b01",
+      "bytes": 68720
+    },
+    {
+      "key": "podcasts-qhc3edwl9sq",
+      "path": "assets/podcasts/qhC3EDWL9SQ.jpg",
+      "title": "qhC3EDWL9SQ",
+      "alt": "",
+      "sha1": "d9b92e9a028d0781222981e9ca23dff98e03f5a8",
+      "bytes": 29051
+    },
+    {
+      "key": "podcasts-ydy7oo-htj4",
+      "path": "assets/podcasts/yDY7oO_HTj4.jpg",
+      "title": "yDY7oO HTj4",
+      "alt": "",
+      "sha1": "e1fa8e403a41a0b8bbec6a2f7bbb1f5de12fdca9",
+      "bytes": 64013
+    },
+    {
+      "key": "podcasts-dfkuhc0ypxy",
+      "path": "assets/podcasts/dfKuHC0YpXY.jpg",
+      "title": "dfKuHC0YpXY",
+      "alt": "",
+      "sha1": "1d69e365d41ee6d42c7acac7c9702f132e98077a",
+      "bytes": 60629
+    },
+    {
+      "key": "podcasts-fnp1dewspbs",
+      "path": "assets/podcasts/fnp1dEWSpbs.jpg",
+      "title": "fnp1dEWSpbs",
+      "alt": "",
+      "sha1": "8e827a9e54e42baf5820da16417d7a4d0e3d7e91",
+      "bytes": 55806
+    },
+    {
+      "key": "podcasts-tvilzpqghjo",
+      "path": "assets/podcasts/tVilzpqgHJo.jpg",
+      "title": "tVilzpqgHJo",
+      "alt": "",
+      "sha1": "9c8538e2c98e9c29dde8aff1b18426a98cdd92b3",
+      "bytes": 80180
+    },
+    {
+      "key": "podcasts-5cltpclp7ec",
+      "path": "assets/podcasts/5cltPCLP7ec.jpg",
+      "title": "5cltPCLP7ec",
+      "alt": "",
+      "sha1": "119c0745cb4a7c77fba21ca770f4d5ef8fdbe793",
+      "bytes": 69578
+    },
+    {
+      "key": "podcasts-cij-ux3vpgu",
+      "path": "assets/podcasts/CiJ_uX3VPGU.jpg",
+      "title": "CiJ uX3VPGU",
+      "alt": "",
+      "sha1": "dae3a663dc150ce8becdb8c09752f3229909dcbf",
+      "bytes": 66776
+    },
+    {
+      "key": "podcasts-dxbstzijytg",
+      "path": "assets/podcasts/dxbStzijYtg.jpg",
+      "title": "dxbStzijYtg",
+      "alt": "",
+      "sha1": "69c0a82dfc2bf38aa64301eb721adb1f89503ad5",
+      "bytes": 40746
+    },
+    {
+      "key": "img-invite",
+      "path": "assets/img/invite.jpg",
+      "title": "invite",
+      "alt": "Saad Hashmani holding a heavy wooden door open and inviting you in",
+      "sha1": "6088ffc8a57b019ca16fbbb192a139063d9b724e",
+      "bytes": 178104
+    },
+    {
+      "key": "join-bg",
+      "path": "assets/join/bg.jpg",
+      "title": "bg",
+      "alt": "",
+      "sha1": "8df8e282447423fb1fe6e4defac178d8cce95204",
+      "bytes": 124450
+    }
+  ],
+  "settings_map": {
+    "options.logo": "logo-h-university",
+    "options.partner.logo": "partner-trading-papa",
+    "options.members.faces": [
+      "members-m1",
+      "members-m2",
+      "members-m3",
+      "members-m4",
+      "members-m5"
+    ],
+    "seo.og_image": "img-hero",
+    "hero.plate": "img-hero-plate",
+    "hero.founder": "img-hero",
+    "problem.image": "img-gap",
+    "founder.photo": "img-founder",
+    "mission.cards.0.img": "img-platform",
+    "mission.cards.1.img": "img-mission-community",
+    "mission.cards.2.img": "img-mission-opportunity",
+    "academy.plate": "desk-desk-plate",
+    "academy.video": "desk-desk-loop",
+    "academy.courses.0.obj": "desk-private-label",
+    "academy.courses.1.obj": "desk-wholesale",
+    "academy.courses.2.obj": "desk-crypto",
+    "academy.courses.3.obj": "desk-shopify",
+    "academy.courses.4.obj": "desk-tiktok",
+    "academy.courses.5.obj": "desk-video-editing",
+    "academy.courses.6.obj": "desk-client",
+    "academy.courses.7.obj": "desk-immigration",
+    "academy.courses.8.obj": "desk-daraz",
+    "academy.courses.9.obj": "desk-ai",
+    "community.img_dark": "city-city-0",
+    "community.img_mid": "city-city-1",
+    "community.img_lit": "city-city-2",
+    "podcasts.episodes.0.cover": "podcasts-kcjlfhkcpj4",
+    "podcasts.episodes.1.cover": "podcasts-gz5ymezzrsm",
+    "podcasts.episodes.2.cover": "podcasts-iun7ttxftmk",
+    "podcasts.episodes.3.cover": "podcasts-mvxua-u3sw4",
+    "podcasts.episodes.4.cover": "podcasts-wanstcddy-w",
+    "podcasts.episodes.5.cover": "podcasts-wk0ch-uzeey",
+    "podcasts.episodes.6.cover": "podcasts-xbch7a01qc0",
+    "podcasts.episodes.7.cover": "podcasts-xzrwiopkoky",
+    "podcasts.episodes.8.cover": "podcasts-ykecu0rn-xa",
+    "podcasts.episodes.9.cover": "podcasts-zau6u6wgwgy",
+    "podcasts.episodes.10.cover": "podcasts-zyobktussec",
+    "podcasts.episodes.11.cover": "podcasts-a7aaahqifhq",
+    "podcasts.episodes.12.cover": "podcasts-qbvuriaribc",
+    "podcasts.episodes.13.cover": "podcasts-qhc3edwl9sq",
+    "podcasts.episodes.14.cover": "podcasts-ydy7oo-htj4",
+    "podcasts.episodes.15.cover": "podcasts-dfkuhc0ypxy",
+    "podcasts.episodes.16.cover": "podcasts-fnp1dewspbs",
+    "podcasts.episodes.17.cover": "podcasts-tvilzpqghjo",
+    "podcasts.episodes.18.cover": "podcasts-5cltpclp7ec",
+    "podcasts.episodes.19.cover": "podcasts-cij-ux3vpgu",
+    "podcasts.episodes.20.cover": "podcasts-dxbstzijytg",
+    "door.image": "img-invite",
+    "join.bg": "join-bg"
+  }
+}
