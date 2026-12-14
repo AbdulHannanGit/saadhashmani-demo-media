@@ -64,8 +64,8 @@
       "path": "assets/img/hero.jpg",
       "title": "hero",
       "alt": "",
-      "sha1": "6ef164ebf221f31c6016c6be7f6ec7e041079c91",
-      "bytes": 153450
+      "sha1": "83ab1b96ff2dcfc86f7c12dbbe13a098a9c7cfd6",
+      "bytes": 171381
     },
     {
       "key": "img-hero-plate",
@@ -88,8 +88,8 @@
       "path": "assets/img/founder.jpg",
       "title": "founder",
       "alt": "Saad Hashmani standing by a tall window at dusk",
-      "sha1": "cff29e0a58053e9ebe3f875708584a259fc543c5",
-      "bytes": 159380
+      "sha1": "7b7a009a45dc16e048a4896fb87651c610466b94",
+      "bytes": 180695
     },
     {
       "key": "img-platform",
@@ -408,8 +408,8 @@
       "path": "assets/img/invite.jpg",
       "title": "invite",
       "alt": "Saad Hashmani holding a heavy wooden door open and inviting you in",
-      "sha1": "6088ffc8a57b019ca16fbbb192a139063d9b724e",
-      "bytes": 178104
+      "sha1": "6f343844fbefa5d32ec101bc8862961f315b5055",
+      "bytes": 195544
     },
     {
       "key": "join-bg",
